@@ -13,4 +13,7 @@ void main(String[] args) throws Exception {
 
     IO.println("\n=== 5. OOP ===");
     RaceConditionExerciseOOP.main(args);
+
+    IO.println("\n=== 6. Functional / immutable ===");
+    RaceConditionExerciseFunctional.main(args);
 }
