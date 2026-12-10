@@ -10,4 +10,7 @@ void main(String[] args) throws Exception {
 
     IO.println("\n=== 4. No shared state ===");
     RaceConditionExerciseNoSharedState.main(args);
+
+    IO.println("\n=== 5. OOP ===");
+    RaceConditionExerciseOOP.main(args);
 }
